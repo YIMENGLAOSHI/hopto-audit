@@ -1,0 +1,7 @@
+﻿id,claim,claim_scene,evidence_scene,evidence,source,value,scope_declared,notes
+T-01,Hopcopter 20g 加速度跳跃、最高 3.6 m,实验室地面,实验室地面,E2,Science Robotics 2024,3.6,Crazyflie+弹性腿原型；实验室水平地面,主张=证据场景（负对照 J1 用）
+T-02,反作用力状态估算实现连续跳跃闭环,实验室地面,实验室地面,E2,Science Robotics 2024,,RISLAB 原始实验,主张=证据场景
+T-03,可搭载相机和 LiDAR 实现 AI 自主导航,未声明,未声明,E1,hopto.tech 官网,,接口/载荷规格未声明 -> J3 UNVERIFIED,官网宣称
+T-04,可用于洞穴测绘,洞穴,实验室地面,E1,hopto.tech 官网,,洞穴场景无任何实测,场景外推 -> J2 命中
+T-05,Hop-1 是 Hopcopter 改进型号（IROS 2026 计划）,未声明,未声明,E1,B 站 HopTo 账号标签,,本地未找到独立佐证,发布计划类主张
+T-06,Hop-1 测绘功能具体精度/范围,洞穴,,E0,,,未找到,brief 明示 E0 -> 排除
