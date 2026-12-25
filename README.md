@@ -1,5 +1,9 @@
 # hopto-audit — HopTo/Hop-1 主张限定条件审计（garden-feasibility 00 号执行线）
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/hopto-audit/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 场景外推审计（E1 官网 vs E2 实验室）+ 跳跃挂载动载荷预算工具。
 零第三方依赖（Python 3.8+），判据冻结于代码。
 
